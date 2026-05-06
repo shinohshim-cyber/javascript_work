@@ -25,3 +25,11 @@ console.log(true && false && '뉴진스') // false
 let input = '';
 const userName = input || '익명';
 console.log(userName) // 익명
+
+//  널 병합 연산자
+console.log('-----------------------')
+let name;
+console.log(name)
+//  ?? : name이 null or undefined이 아니면 출력, 널이면 다음 것 출력
+name = name ?? '안유진';
+console.log(name)
